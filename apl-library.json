@@ -1,20 +1,20 @@
 {
-  "name": "colectica_api",
-  "package": "Colectica_API",
-  "version": "1.0.0",
-  "title": "مكتبة colectica_api — مكتبة colectica_api للغة APL للغة APL",
-  "description": "مكتبة colectica_api للغة APL. كلمات عربية للغة APL تلف حزمة colectica_api.",
-  "entry": "colectica_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Colectica_API"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "colectica_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-colectica_api"
+ "name": "colectica_api",
+ "package": "Colectica_API",
+ "version": "1.0.0",
+ "title": "مكتبة colectica_api للغة APL",
+ "description": "مكتبة colectica_api للغة APL. كلمات عربية للغة APL تلف حزمة colectica_api.",
+ "entry": "colectica_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Colectica_API"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "colectica_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-colectica_api"
 }
