@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة colectica_api للغة APL
 
 مكتبة colectica_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colectica_api`.
